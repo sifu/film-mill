@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Film Mill - Coming Soon</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'haas': ['Alte Haas Grotesk', 'sans-serif'],
+                    },
+                    colors: {
+                        'bg-dark': '#333532',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @font-face {
+            font-family: 'Alte Haas Grotesk';
+            src: url('fonts/AlteHaasGroteskRegular.ttf') format('truetype');
+            font-weight: 400;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'Alte Haas Grotesk';
+            src: url('fonts/AlteHaasGroteskBold.ttf') format('truetype');
+            font-weight: 700;
+            font-style: normal;
+        }
+
+        body {
+            font-family: 'Alte Haas Grotesk', sans-serif;
+            background-color: #000;
+        }
+
+        /* Full viewport height sections */
+        .image-section {
+            position: relative;
+            min-height: 100vh;
+            min-height: 100dvh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .image-section-img {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            height: 100%;
+            width: auto;
+            max-width: 100%;
+            object-fit: cover;
+        }
+
+
+        /* Text overlay container */
+        .text-overlay {
+            position: relative;
+            z-index: 10;
+            background-color: rgba(51, 53, 50, 0.85);
+            padding: 2rem;
+            max-width: 90%;
+        }
+
+
+        /* Logo positioning */
+        .logo-overlay {
+            position: absolute;
+            top: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 20;
+            width: 150px;
+        }
+
+        @media (min-width: 768px) {
+            .logo-overlay {
+                width: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body class="text-white uppercase">
+    <div class="w-full max-w-[700px] mx-auto bg-[#333532] text-white relative">
+
+    <!-- Section 1: Logo + First Image + Hero Text -->
+    <section class="image-section">
+        <img src="images/BILD1.jpg" alt="Film Mill Interior" class="image-section-img">
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-center">
+        Coming soon
+      </div>
+      <img src="images/arrow.gif" class="w-20 h-auto absolute bottom-4 left-1/2 -translate-x-1/2">
+    </section>
+    <section class="p-4 mx-auto">
+            <h1 class="text-xs md:text-sm font-bold leading-tight">
+                From silence to cinema – create where nature inspires
+            </h1>
+            <p class="text-xs md:text-sm leading-relaxed">
+                Located on the grounds of a former Czech mill dating back to 1722, this unique workspace and residence is nestled between the gentle hills of the Weinviertel and Waldviertel in Lower Austria. An old horse stable has been carefully and non-invasively restored using regional and natural materials, following the highest ecological standards and preserving the soul of the past while creating room for contemporary creativity.
+            </p>
+            <p class="text-xs md:text-sm leading-relaxed">
+                Just 50 minutes by train from Vienna, yet surrounded by trees and farmland, this place offers a tranquil and atmospheric setting for creative work and rural living.
+            </p>
+            <p class="text-xs md:text-sm leading-relaxed">
+                The project aims to open up the unique film location potential of Lower Austria to a broader international audience of filmmakers and creatives. By revitalizing historic structures and integrating them into the cultural fabric of the region, this initiative supports sustainable regional development and strengthens the visibility of Lower Austria as a destination for film and art.
+            </p>
+    </section>
+
+    <!-- Section 2: Second Image + About Text -->
+    <section class="w-full relative">
+        <img src="images/BILD2.jpg" alt="Film Mill Windows" class="w-full">
+
+        <div class="absolute top-1/2  -translate-y-1/2 p-4">
+            <h2 class="text-xs md:text-sm font-bold">
+                For creatives seeking focus, community and calm.
+            </h2>
+            <p class="text-xs md:text-sm leading-relaxed">
+                With three private rooms, a cinema and adaptable workspaces, the Film Mill caters to the diverse needs of filmmakers, composers, and artists — from sound design and film scoring to color grading, preproduction and postproduction. Merging historic architecture with ecological restoration, it's a unique place where the past and present meet to foster creative flow.
+            </p>
+        </div>
+        <div class="absolute bottom-0 left-0 p-4">
+            <h2 class="text-xs md:text-sm font-bold">
+                What we offer
+            </h2>
+            <ul class="text-xs md:text-sm leading-relaxed">
+                <li>tranquil, inspiring rural atmosphere with high-speed fiber internet</li>
+                <li>eco friendly flexible and customizable workspaces</li>
+                <li>reachable by train and bicycle</li>
+                <li>private cinema / screening room</li>
+                <li>three individual bedrooms with two bathrooms</li>
+                <li>open-plan kitchen for shared meals</li>
+                <li>local wineries and farms provide fresh regional produce</li>
+                <li>option of a unique chef crafting meals during your stay</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Section 4: Contact -->
+    <section class="mt-20 p-4 max-w-[709px] mx-auto">
+        <div class="max-w-3xl ">
+            <h2 class="text-sm md:text-md font-bold mb-6">
+                Contact
+            </h2>
+            <p class="text-xs md:text-sm leading-relaxed">
+          Film Mill GmbH
+        </p>
+            <a href="mailto:film.mill.lower.austria@gmail.com" class="text-xs md:text-sm leading-relaxed hover:underline">
+                film.mill.lower.austria@gmail.com
+            </a>
+        </div>
+    </section>
+
+    </div>
+</body>
+</html>
